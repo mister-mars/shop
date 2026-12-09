@@ -2,3 +2,19 @@ body {
     min-height: 100vh;
     background-color: antiquewhite;
 }
+.produkti{
+    font-size: 20px;
+    color: red;
+}
+.polca {
+    list-style: none;
+}
+.polca:hover {
+    color: rgb(127, 79, 6);
+}
+.korzina {
+    margin-left: 40px;
+    padding: 5px 10px;
+    border-radius: 6px;
+    border: 1px solid #26400c; 
+}
