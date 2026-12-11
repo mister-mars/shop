@@ -18,3 +18,10 @@ body {
     border-radius: 6px;
     border: 1px solid #26400c; 
 }
+.polca {
+    display: flex;
+    gap: 1em;
+}
+.polca p {
+    margin: 0;
+}
